@@ -101,7 +101,7 @@ export default function Contact() {
             {/* Map */}
             <div className="rounded-2xl overflow-hidden shadow-lg border border-slate-200 aspect-[4/3] w-full">
               <iframe
-                src="https://maps.google.com/maps?q=MC-851+Pathar+Road+Green+Town+Shah+Faisal+Colony+Karachi&output=embed"
+                src="https://maps.google.com/maps?q=Farabi+Coaching+Centre&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
