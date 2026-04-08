@@ -72,7 +72,7 @@ const jsonLd = {
   logo: "https://farabicoachingcentre.com/logo.png",
   image:
     "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=800&h=600&fit=crop",
-  telephone: "+92-333-3737490",
+  telephone: "+92-311-9178729",
   email: "shr.script@gmail.com",
   address: {
     "@type": "PostalAddress",

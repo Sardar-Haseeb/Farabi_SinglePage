@@ -149,7 +149,7 @@ export default function Footer() {
                   href="tel:+923119178729"
                   className="text-slate-400 hover:text-emerald-400 transition-colors text-sm"
                 >
-                  +92-333-3737490
+                  +92-311-9178729
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

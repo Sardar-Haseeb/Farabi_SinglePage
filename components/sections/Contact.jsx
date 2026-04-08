@@ -126,7 +126,7 @@ export default function Contact() {
                 icon={Phone}
                 color="blue"
                 label="Phone / WhatsApp"
-                value="+92-333-3737490"
+                value="+92-311-9178729"
                 href="tel:+923119178729"
               />
               <ContactInfoItem
